@@ -1,0 +1,64 @@
+{
+  "phRules": [
+    {
+      "rangeName": "Strongly Acidic (pH < 5.5)",
+      "minPh": 0.0,
+      "maxPh": 5.49,
+      "status": "Acidic",
+      "primaryRecommendation": "Agricultural Lime (Calcium Carbonate) or Dolomite Lime",
+      "dosage": "2.0 - 3.5 tons per hectare applied 3-4 weeks prior to sowing",
+      "reasoning": "Soil acidity limits phosphorus availability and microbial activity. Lime raises pH and neutralizes toxic aluminum.",
+      "additions": ["Organic Compost / Vermicompost", "Calcium Nitrate", "Rock Phosphate"]
+    },
+    {
+      "rangeName": "Slightly Acidic (pH 5.5 - 6.4)",
+      "minPh": 5.5,
+      "maxPh": 6.49,
+      "status": "Slightly Acidic",
+      "primaryRecommendation": "Balanced NPK + Light Liming / Biofertilizers",
+      "dosage": "NPK 12-32-16 or 19-19-19 + 500 kg/ha Lime",
+      "reasoning": "Suitable for most field crops like rice, potato, groundnut, and maize. Slight correction maintains nutrient uptake.",
+      "additions": ["Azotobacter / Rhizobium", "Phosphate Solubilizing Bacteria (PSB)"]
+    },
+    {
+      "rangeName": "Optimal Neutral (pH 6.5 - 7.5)",
+      "minPh": 6.5,
+      "maxPh": 7.5,
+      "status": "Optimal",
+      "primaryRecommendation": "Standard Balanced NPK (19-19-19 / 20-20-20) & Organic Manure",
+      "dosage": "As per crop NPK demand (e.g. 120:60:40 kg/ha for cereals)",
+      "reasoning": "Ideal pH balance where major macronutrients (N, P, K) and micronutrients (Zn, Fe, Boron) are maximally available.",
+      "additions": ["Farmyard Manure (FYM)", "Zinc Sulfate @ 25 kg/ha", "Neem-coated Urea"]
+    },
+    {
+      "rangeName": "Slightly Alkaline (pH 7.51 - 8.2)",
+      "minPh": 7.51,
+      "maxPh": 8.2,
+      "status": "Slightly Alkaline",
+      "primaryRecommendation": "Gypsum (Calcium Sulfate) or Elemental Sulfur + Ammonium Sulfate",
+      "dosage": "Gypsum @ 500 kg - 1 ton/ha + Ammonium Sulfate as Nitrogen source",
+      "reasoning": "High pH causes Micronutrient fixations (Iron, Zinc, Manganese lockup). Ammonium sulfate helps lower root zone pH.",
+      "additions": ["Chelated Iron (Fe-EDTA)", "Chelated Zinc", "Organic Acid Refiners / Green Manure"]
+    },
+    {
+      "rangeName": "Strongly Alkaline (pH > 8.2)",
+      "minPh": 8.21,
+      "maxPh": 14.0,
+      "status": "Alkaline / Saline",
+      "primaryRecommendation": "Agricultural Gypsum + Pyrites + Organic Mulch",
+      "dosage": "Gypsum @ 2.5 - 4.0 tons/ha + Deep tillage and leaching",
+      "reasoning": "Excess sodium ions compress soil pores and prevent root respiration. Gypsum displaces sodium and restores drainage.",
+      "additions": ["Dhaincha (Green Manure)", "Sulfur-coated Urea", "Pressmud"]
+    }
+  ],
+  "soilTypeSpecific": {
+    "Black": "Rich in Calcium & Magnesium, but prone to Nitrogen and Zinc deficiency. Apply Neem-coated Urea in split doses and Zinc Sulfate.",
+    "Red": "Deficient in Nitrogen, Phosphorus, and Humus. High P-fixation capacity; apply Single Super Phosphate (SSP) near root zone.",
+    "Alluvial": "Highly fertile but requires balanced Nitrogen and Potash replenishment. Split application of Urea prevents leaching.",
+    "Sandy": "Low nutrient retention and rapid leaching. Apply fertilizers in frequent small doses along with organic compost.",
+    "Clay": "High CEC but poor drainage. Apply organic FYM to improve pore space and avoid over-fertilizing with soluble salts.",
+    "Loamy": "Excellent physical condition; responds very well to standard organic FYM and inorganic NPK split doses.",
+    "Laterite": "Low in fertility, highly washed out P & K. Apply Lime + Rock Phosphate + Potash regularly.",
+    "Silt": "Retains moisture well but compacts easily; combine organic compost with balanced NPK."
+  }
+}

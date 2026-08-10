@@ -1,0 +1,132 @@
+{
+  "pests": {
+    "Cotton (Kapás)": [
+      {
+        "name": "Pink Bollworm (Pectinophora gossypiella)",
+        "type": "Insect Pest",
+        "symptoms": "Larvae bore into squares and bolls, rosette flowers, lint staining, and unopened damaged bolls.",
+        "prevention": "Install Yellow sticky traps and Pheromone traps @ 5/acre. Avoid extended cotton stubble.",
+        "organicTreatment": "Neem Oil 10,000 PPM @ 5ml/liter water or Beauveria bassiana @ 5g/liter.",
+        "chemicalTreatment": "Spray Profenofos 50% EC @ 2ml/liter or Emamectin Benzoate 5% SG @ 0.4g/liter."
+      },
+      {
+        "name": "Cotton Aphids & Thrips",
+        "type": "Sucking Pest",
+        "symptoms": "Curling of young leaves, honeydew excretion, soot-black mold on leaves, stunted plant growth.",
+        "prevention": "Intercrop with Cowpea or Maize to encourage beneficial ladybird beetles.",
+        "organicTreatment": "Spray 5% Neem Seed Kernel Extract (NSKE) or Dashparni ark @ 20ml/liter.",
+        "chemicalTreatment": "Spray Imidacloprid 17.8% SL @ 0.5ml/liter or Acetamiprid 20% SP @ 0.2g/liter."
+      }
+    ],
+    "Maize (Corn)": [
+      {
+        "name": "Fall Armyworm (Spodoptera frugiperda)",
+        "type": "Insect Pest",
+        "symptoms": "Scraped leaves, characteristic window-pane damage, whorl filled with sawdust-like frass.",
+        "prevention": "Deep autumn plowing to expose pupae. Plant early and avoid staggered sowing.",
+        "organicTreatment": "Apply Metarhizium anisopliae @ 5g/liter or release Trichogramma egg parasitoids.",
+        "chemicalTreatment": "Spray Chlorantraniliprole 18.5% SC @ 0.4ml/liter directed into plant whorls."
+      },
+      {
+        "name": "Maize Stem Borer",
+        "type": "Insect Pest",
+        "symptoms": "Shot holes on leaves, 'dead heart' drying of central shoots in young plants.",
+        "prevention": "Destroy infected stubble. Intercrop with legumes like Cowpea.",
+        "organicTreatment": "Release Trichogramma chilonis wasps @ 50,000/acre.",
+        "chemicalTreatment": "Apply Carbofuran 3G granules @ 3-4 granules per whorl."
+      }
+    ],
+    "Rice / Paddy (Dhan)": [
+      {
+        "name": "Yellow Stem Borer",
+        "type": "Insect Pest",
+        "symptoms": "'Dead heart' in vegetative phase and 'White ears' (empty pale panicles) at flowering.",
+        "prevention": "Clip leaf tips before transplanting to remove egg masses. Maintain optimum water level.",
+        "organicTreatment": "Pheromone traps @ 8/acre. Spray Neem oil @ 5ml/liter.",
+        "chemicalTreatment": "Apply Cartap Hydrochloride 4G granules @ 10 kg/acre in standing water."
+      },
+      {
+        "name": "Paddy Blast Disease (Magnaporthe oryzae)",
+        "type": "Fungal Disease",
+        "symptoms": "Spindle-shaped spots on leaves with gray centers and brown margins; neck rot at panicle base.",
+        "prevention": "Avoid excess nitrogen fertilizer. Use resistant seed varieties.",
+        "organicTreatment": "Spray Pseudomonas fluorescens @ 10g/liter water.",
+        "chemicalTreatment": "Spray Tricyclazole 75% WP @ 0.6g/liter or Isoprothiolane @ 1.5ml/liter."
+      }
+    ],
+    "Wheat (Gehun)": [
+      {
+        "name": "Yellow / Stripe Rust (Puccinia striiformis)",
+        "type": "Fungal Disease",
+        "symptoms": "Bright yellow pustules arranged in linear stripes along leaf veins.",
+        "prevention": "Sow recommended rust-resistant varieties like HD-2967, PBW-550. Avoid late sowing.",
+        "organicTreatment": "Foliar spray of Cow urine (10%) + Sour buttermilk formulation.",
+        "chemicalTreatment": "Spray Propiconazole 25% EC @ 1ml/liter immediately upon first symptom appearance."
+      },
+      {
+        "name": "Wheat Aphid",
+        "type": "Sucking Pest",
+        "symptoms": "Clusters of green aphids on ears and leaves sucking sap, reducing grain filling weight.",
+        "prevention": "Conserve natural predators like Chrysoperla and Ladybird beetles.",
+        "organicTreatment": "Neem seed kernel extract 5% spray.",
+        "chemicalTreatment": "Spray Dimethoate 30% EC @ 1.5ml/liter or Thiamethoxam 25% WG @ 0.2g/liter."
+      }
+    ],
+    "Soybean": [
+      {
+        "name": "Girdle Beetle (Obereopsis brevis)",
+        "type": "Insect Pest",
+        "symptoms": "Double ring girdling cut marks on petioles or stems, causing wilting above the cut.",
+        "prevention": "Collect and destroy infested plant parts early. Use bird perches @ 20/acre.",
+        "organicTreatment": "Spray Beauveria bassiana @ 5g/liter.",
+        "chemicalTreatment": "Spray Thiacloprid 21.7% SC @ 1.5ml/liter or Triazophos 40% EC @ 2ml/liter."
+      }
+    ],
+    "Groundnut / Peanut": [
+      {
+        "name": "Tikka Leaf Spot (Cercospora)",
+        "type": "Fungal Disease",
+        "symptoms": "Dark circular brown-black spots with yellow halo on leaves leading to premature leaf fall.",
+        "prevention": "Rotate crops with non-legumes. Deep plowing of crop residue.",
+        "organicTreatment": "Spray Trichoderma viride formulations.",
+        "chemicalTreatment": "Spray Mancozeb 75% WP @ 2g/liter or Carbendazim @ 1g/liter."
+      }
+    ],
+    "Tomato": [
+      {
+        "name": "Tomato Early Blight",
+        "type": "Fungal Disease",
+        "symptoms": "Concentric ring target-board spots on lower mature leaves, yellowing and leaf defoliation.",
+        "prevention": "Mulching and drip irrigation to prevent soil splash onto lower leaves.",
+        "organicTreatment": "Spray Copper Oxychloride @ 2.5g/liter or Bacillus subtilis.",
+        "chemicalTreatment": "Spray Chlorothalonil 75% WP @ 2g/liter."
+      },
+      {
+        "name": "Whitefly & Leaf Curl Virus",
+        "type": "Viral / Sucking Pest Vector",
+        "symptoms": "Downward curling, puckering, and stunting of foliage caused by whitefly virus transmission.",
+        "prevention": "Yellow sticky traps @ 10/acre and barrier crops like Sorghum around field.",
+        "organicTreatment": "Spray Neem Oil 10,000 PPM @ 3ml/liter.",
+        "chemicalTreatment": "Spray Diafenthiuron 50% WP @ 1g/liter."
+      }
+    ],
+    "Default / General": [
+      {
+        "name": "General Sucking Pests (Aphids/Jassids/Mites)",
+        "type": "Sucking Pest",
+        "symptoms": "Leaf curling, yellowing, honeydew deposits, and leaf drop.",
+        "prevention": "Maintain clean field margins, use yellow sticky traps, maintain optimum spacing.",
+        "organicTreatment": "Spray 5% Neem Seed Kernel Extract (NSKE) or soap water solution (5g/L).",
+        "chemicalTreatment": "Spray Imidacloprid 17.8% SL @ 0.5ml/liter or Thiamethoxam @ 0.25g/liter."
+      },
+      {
+        "name": "Root Rot & Damping Off",
+        "type": "Fungal / Soil Disease",
+        "symptoms": "Softening and decay of seedling stem base near soil line, wilting.",
+        "prevention": "Ensure good drainage, avoid waterlogging, treat seeds before sowing.",
+        "organicTreatment": "Seed treatment with Trichoderma viride @ 10g/kg seed.",
+        "chemicalTreatment": "Soil drenching with Carbendazim 50% WP @ 1g/liter."
+      }
+    ]
+  }
+}

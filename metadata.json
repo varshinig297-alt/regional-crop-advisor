@@ -1,0 +1,6 @@
+{
+  "name": "Regional Crop Advisor",
+  "description": "A beginner-friendly crop, fertilizer, weather, irrigation, and pest management advisor with rule-based recommendations.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
